@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <!-- viewport-fit + no user scaling = proper full-screen game on phones -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#E8553D" />
+  <meta name="description" content="Little Chef Adventures – an interactive cartoon cooking game. Pick a chef, cook 5 dishes, serve customers and download your cooking report." />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <title>Little Chef Adventures</title>
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+
+  <!-- Cartoon fonts: Fredoka (titles) + Nunito (body text) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+  <!--
+    Critical styles are written right here, so the page looks correct from the
+    very first moment (no flash of an unstyled page while JavaScript loads).
+    The rest of the styles are in src/style.css.
+  -->
+  <style>
+    html, body { margin: 0; width: 100%; height: 100%; overflow: hidden;
+      background: radial-gradient(circle at 50% 30%, #FFB36B 0%, #E8553D 55%, #8A3A26 100%); }
+    #app { position: fixed; inset: 0; }
+    #game-container { width: 100%; height: 100%; }
+    #rotate-hint { display: none; }
+    #loading { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center;
+      justify-content: center; gap: 18px; color: #FFF6E9; font: 800 22px 'Nunito', Arial, sans-serif; }
+    #loading .spinner { width: 64px; height: 64px; border-radius: 50%; border: 8px solid rgba(255, 246, 233, 0.35);
+      border-top-color: #FFF6E9; animation: spin 0.9s linear infinite; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+  </style>
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+  <div id="app">
+    <!-- Phaser puts the game canvas in here -->
+    <div id="game-container"></div>
+    <div id="loading"><div class="spinner"></div>Loading Little Chef Adventures…</div>
+  </div>
+
+  <!-- Shown only on small phones held upright (see style.css) -->
+  <div id="rotate-hint">
+    <div class="rotate-card">
+      <div class="phone"></div>
+      <h2>Turn your phone sideways</h2>
+      <p>Little Chef Adventures plays best in landscape mode.</p>
+      <button id="rotate-continue" type="button">Play anyway</button>
+    </div>
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
