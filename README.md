@@ -1,65 +1,38 @@
  <div align="center">
 
-<h1>LITTLE CHEF ADVENTURES</h1>
+# LITTLE CHEF ADVENTURES
 
-<h3>An Interactive Cooking Game Built for Creative Learning</h3>
-
-<p>
-<a href="https://little-chef-adventures.vercel.app/">
-<img src="https://img.shields.io/badge/LIVE_DEMO-Visit_Project-FF8A3D?style=for-the-badge" alt="Live Demo">
-</a>
-<img src="https://img.shields.io/badge/PHASER-3-2FB3A3?style=for-the-badge" alt="Phaser 3">
-<img src="https://img.shields.io/badge/VITE-6-646CFF?style=for-the-badge" alt="Vite">
-<img src="https://img.shields.io/badge/JAVASCRIPT-ES6+-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
-</p>
+### An Interactive Cooking Game Built for Creative Learning
 
 <p>
-<strong>Little Chef Adventures</strong> is an interactive browser-based cooking game where players become virtual chefs, prepare delicious dishes, serve customers, and improve their cooking skills through engaging mini-games.
+  <img src="https://img.shields.io/badge/PHASER-3-2FB3A3?style=for-the-badge" alt="Phaser 3">
+  <img src="https://img.shields.io/badge/VITE-6-646CFF?style=for-the-badge" alt="Vite">
+  <img src="https://img.shields.io/badge/JAVASCRIPT-ES6+-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
 </p>
 
-<p>
-<a href="https://little-chef-adventures.vercel.app/">Live Demo</a> |
-<a href="https://github.com/maryamasif1091-cpu/little-chef-adventures">GitHub Repository</a>
-</p>
+**Little Chef Adventures** is an interactive browser-based cooking game where players become virtual chefs, prepare delicious dishes, serve customers, and improve their cooking skills through engaging mini-games.
+
+[Live Demo](https://little-chef-adventures.vercel.app/) | [GitHub Repository](https://github.com/maryamasif1091-cpu/little-chef-adventures)
 
 </div>
 
----
 
-<h2 align="center">OVERVIEW</h2>
+## FEATURES
 
-Little Chef Adventures is an interactive cooking simulation game designed to provide an engaging virtual kitchen experience.
-
-Players can customize their chef, select different recipes, collect ingredients, prepare food, manage cooking temperatures, and serve customers. Each cooking session provides a performance score based on accuracy, preparation, timing, and presentation.
-
-The game combines interactive gameplay, animated characters, visual feedback, sound effects, and a scoring system to create an enjoyable cooking adventure.
-
----
-
-<h2 align="center">FEATURES</h2>
-
-- **Interactive Cooking Gameplay:** Complete multiple cooking stages through engaging mini-games.
-- **Chef Selection:** Choose a chef character before starting your cooking adventure.
-- **Custom Character Creation:** Personalize your chef's appearance and name.
+- **Interactive Cooking Gameplay:** Complete multiple cooking stages through mini-games.
+- **Chef Customization:** Select a chef character and personalize its appearance and name.
 - **Multiple Recipes:** Prepare six different dishes with unique ingredients and cooking requirements.
-- **Ingredient Selection:** Choose the correct ingredients while avoiding unnecessary items.
-- **Food Preparation:** Chop ingredients with interactive cutting challenges.
-- **Mixing Challenges:** Prepare recipes by achieving the correct mixing progress.
-- **Temperature Management:** Maintain suitable cooking temperatures.
-- **Cooking Timing:** Monitor cooking progress to achieve the perfect result.
-- **Food Presentation:** Arrange ingredients and toppings to complete each dish.
-- **Customer Selection:** Choose customers with different preferences and moods.
-- **Customer Feedback:** Receive animated reactions and satisfaction ratings.
-- **Scoring System:** Earn points based on your cooking performance.
-- **Rewards and Coins:** Earn coins through completed cooking sessions.
-- **Progress Saving:** Store coins, best scores, cooking history, and custom chef settings using LocalStorage.
-- **PDF Cooking Reports:** Generate and download detailed cooking performance reports.
-- **Sound Effects:** Enjoy interactive audio feedback throughout the game.
+- **Ingredient Selection:** Choose the correct ingredients for each recipe.
+- **Cooking Challenges:** Complete preparation, mixing, temperature, and timing activities.
+- **Customer Interaction:** Serve customers and receive animated feedback.
+- **Scoring and Rewards:** Earn points and coins based on cooking performance.
+- **Progress Saving:** Save coins, best scores, cooking history, and chef settings using LocalStorage.
+- **PDF Reports:** Generate and download cooking performance reports.
+- **Sound Effects:** Enjoy audio feedback throughout the game.
 - **Responsive Game Scaling:** Adapt the game canvas to different screen sizes.
+  
 
----
-
-<h2 align="center">AVAILABLE DISHES</h2>
+## AVAILABLE DISHES
 
 Players can prepare six different recipes:
 
@@ -74,9 +47,7 @@ Players can prepare six different recipes:
 
 Each dish includes its own ingredients, preparation requirements, cooking temperature, and presentation instructions.
 
----
-
-<h2 align="center">GAMEPLAY PROCESS</h2>
+## GAMEPLAY PROCESS
 
 The game follows an interactive cooking journey:
 
@@ -92,9 +63,7 @@ The game follows an interactive cooking journey:
 10. **Deliver the Dish:** Watch the customer's reaction and receive feedback.
 11. **View Your Results:** Review your cooking score and download your PDF report.
 
----
-
-<h2 align="center">SCORING SYSTEM</h2>
+## SCORING SYSTEM
 
 Every completed cooking session is evaluated using a 100-point scoring system.
 
@@ -110,16 +79,14 @@ Every completed cooking session is evaluated using a 100-point scoring system.
 
 The final report includes category-wise performance, total score, accuracy, stars, cooking time, customer satisfaction, and improvement recommendations.
 
----
-
-<h2 align="center">TECHNOLOGIES USED</h2>
+## TECHNOLOGIES USED
 
 <div align="center">
 
 <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
 <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
-<img src="https://img.shields.io/badge/Phaser_3-2FB3A3?style=for-the-badge" alt="Phaser">
+<img src="https://img.shields.io/badge/Phaser_3-2FB3A3?style=for-the-badge" alt="Phaser 3">
 <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite">
 <img src="https://img.shields.io/badge/jsPDF-DC3545?style=for-the-badge" alt="jsPDF">
 
@@ -144,9 +111,7 @@ The final report includes category-wise performance, total score, accuracy, star
 ### Browser Storage
 - LocalStorage
 
----
-
-<h2 align="center">PROJECT STRUCTURE</h2>
+## PROJECT STRUCTURE
 
 ```text
 little-chef-adventures/
@@ -183,14 +148,11 @@ little-chef-adventures/
 └── GUIDEME.md
 ```
 
----
-
-<h2 align="center">INSTALLATION AND SETUP</h2>
+## INSTALLATION AND SETUP
 
 Follow these steps to run the project locally.
 
 ### Prerequisites
-
 - Node.js
 - npm
 - Git
@@ -235,25 +197,21 @@ npm run preview
 
 The production-ready files will be generated inside the `dist` directory.
 
----
-
-<h2 align="center">DEPLOYMENT</h2>
+## DEPLOYMENT
 
 <div align="center">
 
 <a href="https://little-chef-adventures.vercel.app/">
-<img src="https://img.shields.io/badge/LIVE_WEBSITE-Visit_Project-FF8A3D?style=for-the-badge" alt="Live Website">
+  <img src="https://img.shields.io/badge/LIVE_WEBSITE-Visit_Project-FF8A3D?style=for-the-badge" alt="Live Website">
 </a>
 
 <a href="https://github.com/maryamasif1091-cpu/little-chef-adventures">
-<img src="https://img.shields.io/badge/GITHUB-View_Repository-181717?style=for-the-badge&logo=github" alt="GitHub Repository">
+  <img src="https://img.shields.io/badge/GITHUB-View_Repository-181717?style=for-the-badge&logo=github" alt="GitHub Repository">
 </a>
 
 </div>
 
----
-
-<h2 align="center">DATA MANAGEMENT</h2>
+## DATA MANAGEMENT
 
 Little Chef Adventures uses browser LocalStorage to maintain player progress.
 
